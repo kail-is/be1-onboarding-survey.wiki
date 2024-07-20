@@ -127,7 +127,7 @@
 * 단일 선택 리스트 후보를 2개 이상 선택할 시 400 Status code를 반환한다.
 
 
-# **4. 설문조사 응답 조회 API**
+## **4. 설문조사 응답 조회 API**
 
 **URL** `GET /surveys/{survey_id}/answers/{answer_id}`
 
