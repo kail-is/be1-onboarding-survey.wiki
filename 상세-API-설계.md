@@ -18,9 +18,9 @@
  , "description": "설문 설명"
  , "objects" : [
       {"type": "text", "content": {"text": "단답형"}, "required": true}
-    , {"type": "rich_text", "content": {"text": "장문형"}, "required": true}
-    , {"type": "radio", "content": {"text": "단일 선택 리스트", "elements": ["element", ...]}, "required": false}
-    , {"type": "check_box", "content": {"text": "다중 선택 리스트", "elements": ["element", ...]}, "required": true}
+    , {"type": "rich_text", "content": {"title": "장문형"}, "required": true}
+    , {"type": "radio", "content": {"title": "단일 선택 리스트", "elements": ["element", ...]}, "required": false}
+    , {"type": "check_box", "content": {"title": "다중 선택 리스트", "elements": ["element", ...]}, "required": true}
     , ...  
   ]
 }
@@ -54,10 +54,10 @@
    "name": "설문명"
  , "description": "설문 설명"
  , "objects" : [
-      {"type": "text", "content": {"text": "단답형"}, "required": true}
-    , {"type": "rich_text", "content": {"text": "장문형"}, "required": true}
-    , {"type": "radio", "content": {"text": "단일 선택 리스트", "elements": ["element", ...]}, "required": false}
-    , {"type": "check_box", "content": {"text": "다중 선택 리스트", "elements": ["element", ...]}, "required": true}
+      {"type": "text", "content": {"title": "단답형"}, "required": true}
+    , {"type": "rich_text", "content": {"title": "장문형"}, "required": true}
+    , {"type": "radio", "content": {"title": "단일 선택 리스트", "elements": ["element", ...]}, "required": false}
+    , {"type": "check_box", "content": {"title": "다중 선택 리스트", "elements": ["element", ...]}, "required": true}
     , ...  
   ]
 }
