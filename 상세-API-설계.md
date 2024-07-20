@@ -45,7 +45,7 @@
 
 ## 2. 설문조사 수정 API
 
-**URL** `PATCH /surveys/{survey_id}/answers/{answer_id}`
+**URL** `PATCH /surveys/{survey_id}`
 
 
 
@@ -97,8 +97,8 @@
    "objects" : [
       {"type": "text", "id": "dg02k", "content": "단답형"}
     , {"type": "rich_text", "id": "4ggk3", "content": "장문형"}
-    , {"type": "radio", "id": "3vjdp", "content": [{"element_id": "2d8g2", "element_value": "요소 1", "selected": true}, ...]},
-    , {"type": "check_box", "id": "ehf20", "content": {"element_id": "fd3g2", "element_value": "요소 3", "selected": true}, ...]}
+    , {"type": "radio", "id": "3vjdp", "content": [{"selected_element": "2d8g2"}]},
+    , {"type": "check_box", "id": "ehf20", "content": {"selected_elements": ["fd3g2", ...]}}
     , ...  
   ]
 }
