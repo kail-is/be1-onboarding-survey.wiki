@@ -135,7 +135,7 @@
 ```
 {
  "answers": [
-   { "answer_id": ""
+   { "answer_id": "396960a5-d35a-4974-be12-654e77b825de"
     , "name": "설문명"
     , "description": "설문 설명"
     , "objects" : [
