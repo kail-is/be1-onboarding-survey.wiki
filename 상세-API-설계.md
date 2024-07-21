@@ -97,7 +97,7 @@
    "objects" : [
       {"type": "text", "id": "dg02k", "content": "단답형"}
     , {"type": "rich_text", "id": "4ggk3", "content": "장문형"}
-    , {"type": "radio", "id": "3vjdp", "content": [{"selected_element": "2d8g2"}]},
+    , {"type": "radio", "id": "3vjdp", "content": {"selected_element": "2d8g2"}},
     , {"type": "check_box", "id": "ehf20", "content": {"checked_elements": ["fd3g2", ...]}}
     , ...  
   ]
