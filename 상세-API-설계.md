@@ -30,8 +30,8 @@
 
 ```
 {
-   "code": "200"
- , "message": "요청 성공"
+  "code": 200,
+  "message": "설문조사 폼이 저장되었습니다."
 }
 ```
 
@@ -50,17 +50,15 @@
 
 ```
 {
-   "name": "설문명"
+   "title": "설문명"
  , "description": "설문 설명"
  , "objects" : [
-      {"type": "text", "content": {"title": "단답형"}, "required": true}
-    , {"type": "rich_text", "content": {"title": "장문형"}, "required": true}
-    , {"type": "radio", "content": {"title": "단일 선택 리스트", "elements": ["element", ...]}, "required": false}
-    , {"type": "check_box", "content": {"title": "다중 선택 리스트", "elements": ["element", ...]}, "required": true}
-    , ...  
+      {"type": "text", "description": "설명1", "title": "단답형", "isRequired": true}
+    , {"type": "rich_text", "description": "설명2", "title": "장문형", "isRequired": true}
+    , {"type": "radio", "description": "설명3", "title": "단일 선택 리스트", "elements": ["element", "element2"], "isRequired": false}
+    , {"type": "check_box", "description": "설명4", "title": "다중 선택 리스트", "elements": ["element", "element2"], "isRequired": true}
   ]
 }
-
 ```
 
 
@@ -69,8 +67,8 @@
 
 ```
 {
-   "code": "200"
- , "message": "요청 성공"
+  "code": 200,
+  "message": "설문조사 수정에 성공했습니다."
 }
 ```
 
