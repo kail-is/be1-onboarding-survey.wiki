@@ -127,7 +127,7 @@
 
 ## **4. 설문조사 응답 조회 API**
 
-**URL** `GET /surveys/{survey_id}/answers/{answer_id}?page_num={page_num}`
+**URL** `GET /surveys/{survey_id}?page_num={page_num}`
 
 
 ```
