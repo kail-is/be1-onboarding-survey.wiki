@@ -50,7 +50,8 @@
 
 ```
 {
-   "title": "설문명"
+   "version": 1
+ , "title": "설문명"
  , "description": "설문 설명"
  , "objects" : [
       {"type": "text", "description": "설명1", "title": "단답형", "isRequired": true}
