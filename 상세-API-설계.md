@@ -76,9 +76,7 @@
 
 * 성공 시 200 Status code(OK)을 반환한다.
 * 해당 설문조사 ID가 없을 시 400 Status code를 반환한다. 
-* 해당 설문조사 응답 ID가 없을 시 400 Status code를 반환한다. 
-* 설문 받을 항목 일치 검증 실패 시 400 Status code를 반환한다. 
-* 설문 받을 항목 순서 검증 실패 시 400 Status code를 반환한다. 
+* 해당 설문조사 응답 ID가 없을 시 400 Status code를 반환한다.
 * 유효성 검증 실패 시 400 Status code를 반환한다.
 * 필수값 검증 실패 시 400 Status code를 반환한다. 
 * 단일 선택 리스트, 다중 선택 리스트 후보 미 지정 시 400 Status code를 반환한다. 
