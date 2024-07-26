@@ -93,6 +93,7 @@
 
 ```
 {
+   "version" : 2
    "objects" : [
       {"type": "text", "id": "dg02k", "content": "단답형"}
     , {"type": "rich_text", "id": "4ggk3", "content": "장문형"}
