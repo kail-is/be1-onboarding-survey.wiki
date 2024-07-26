@@ -9,7 +9,7 @@
 
 **URL** `POST /surveys`
 
-**Request parameters**
+**Request**
 
 
 ```
@@ -47,6 +47,7 @@
 **URL** `PATCH /surveys/{survey_id}`
 
 
+**Request**
 
 ```
 {
@@ -87,6 +88,8 @@
 
 **URL** `POST /surveys/{survey_id}`
 
+
+**Request**
 
 ```
 {
@@ -129,8 +132,9 @@
 
 
 ```
-{
- "answers": [
+{  "code": "200"
+ , "message": "요청 성공"
+ , "answers": [
    { "answer_id": "396960a5-d35a-4974-be12-654e77b825de"
     , "name": "설문명"
     , "description": "설문 설명"
