@@ -131,6 +131,8 @@
 **URL** `GET /surveys/{survey_id}?page_num={page_num}`
 
 
+**Response**
+
 ```
 {  "code": "200"
  , "message": "요청 성공"
@@ -149,15 +151,6 @@
 
 ```
 
-
-**Response**
-
-```
-{
-   "code": "200"
- , "message": "요청 성공"
-}
-```
 
 * 성공 시 200 Status code(OK)을 반환한다.
 * 해당 설문조사 ID가 없을 시 400 Status code를 반환한다. 
